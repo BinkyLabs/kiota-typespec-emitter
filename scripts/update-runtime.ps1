@@ -1,3 +1,7 @@
+param(
+  [string]$GitHubToken
+)
+
 function New-TemporaryFilePath {
   $parent = [System.IO.Path]::GetTempPath()
   $name = [System.IO.Path]::GetRandomFileName()
@@ -8,7 +12,11 @@ $targetPath = Join-Path -Path $PSScriptRoot -ChildPath "../src/kiota/runtime.jso
 
 $currentContent = Get-Content -Path $targetPath -Raw | ConvertFrom-Json
 
-$latestVersion = (Invoke-RestMethod -Uri "https://api.github.com/repos/microsoft/kiota/releases/latest").tag_name.TrimStart("v")
+$headers = @{}
+if (-not [string]::IsNullOrWhiteSpace($GitHubToken)) {
+  $headers["Authorization"] = "Bearer $GitHubToken"
+}
+$latestVersion = (Invoke-RestMethod -Uri "https://api.github.com/repos/microsoft/kiota/releases/latest" -Headers $headers).tag_name.TrimStart("v")
 
 echo "Updating to Kiota version $latestVersion"
 
