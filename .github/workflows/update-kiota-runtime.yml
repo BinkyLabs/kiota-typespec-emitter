@@ -22,7 +22,9 @@ jobs:
 
       - name: Run update-runtime script
         shell: pwsh
-        run: ./scripts/update-runtime.ps1
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: ./scripts/update-runtime.ps1 -GitHubToken $env:GITHUB_TOKEN
 
       - name: Check for changes
         id: changes
