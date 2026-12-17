@@ -1,33 +1,33 @@
 {
-  "kiotaVersion": "1.39.0",
+  "kiotaVersion": "1.40.0",
   "runtimeDependencies": [
     {
       "platformId": "win-x64",
-      "sha256": "2793356d90dc66925975617440b8b1fb8672c1ba2fadf1086239438755bbd2c6"
+      "sha256": "3d9c5f5909c69ca0ccd8e840a255cb1cf46a93a2bdb31cb678bf98622e263fac"
     },
     {
       "platformId": "win-x86",
-      "sha256": "5da08a8ca1cc6cd1f572995186c956e85181f640d602d93df852dc65ec7d4e3c"
+      "sha256": "a1d79f5b5aea3b9eb69e8134d38e0ea73166ce9357baee6ccba641ae17323e36"
     },
     {
       "platformId": "win-arm64",
-      "sha256": "7f4693d9d387cacd579668cce3a3cd31663cc549caf2e7421f2c8dd3eb31381f"
+      "sha256": "712fc72475a55ad611c3bb53f4ce325c9649fb0489d16b5b4473a4a3cb60a3a3"
     },
     {
       "platformId": "linux-x64",
-      "sha256": "1b8fd9de072113772788328bff9f60a2b4a736e799b88dcda6f0b52fc9c5f07a"
+      "sha256": "447797aa669a084cf5b18e6d5d96b6d59d43f93d10f30a2c450635cd4e864152"
     },
     {
       "platformId": "linux-arm64",
-      "sha256": "da8a151fae880cc51c375c79a04e6848c63149b0f055777f9e67f7947eb89487"
+      "sha256": "76833cf0711ba02aaad50aea4d496604ad9e7fe3b8141ff4f5fd47924d342875"
     },
     {
       "platformId": "osx-x64",
-      "sha256": "2ee2670b7368414d8805e5acf364815726037d572352f4bb586cc517170efd44"
+      "sha256": "0bf0934267240a49478436d9fe38bc4ecf3b4e2f687ef4d8b6d977a3ddbf1a85"
     },
     {
       "platformId": "osx-arm64",
-      "sha256": "de03ca9107755bf101df6cac544a91b325ad9bda1e76389421ef767b1a4de4a8"
+      "sha256": "d70721400ae7c6b7c3f4f5614f22ea9262a1e72028a8708ee775bbbede094543"
     }
   ]
 }
