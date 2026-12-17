@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.1.23](https://github.com/BinkyLabs/kiota-typespec-emitter/compare/v0.1.22...v0.1.23) (2026-12-17)
+
+
+### Features
+
+* **emitter:** updates kiota version ([26c3c81](https://github.com/BinkyLabs/kiota-typespec-emitter/commit/26c3c812575a54469681de64193e2bd2b6967fd8))
+* **emitter:** updates kiota version ([d0837f2](https://github.com/BinkyLabs/kiota-typespec-emitter/commit/d0837f2249d826c0187c296d3ac189133b5ab84e))
+
 ## [0.1.22](https://github.com/BinkyLabs/kiota-typespec-emitter/compare/v0.1.21...v0.1.22) (2026-11-21)
 
 
